@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Description:garden note-->
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="garden-note">
+    <title>garden note</title>
+    <conbody>
+        <note id="garden-note">For further information, the Banglore Garden Book is an effective
+                reference. Those plant types marked with and asterisk (*) are especially water
+                efficient and adapted to the city climate.</note>
+    </conbody>
+</concept>

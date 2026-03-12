@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="water_efficient_plants">
+    <title>Water-efficient plants</title>
+    <conbody>
+        <p>This list contains the names of various plant materials that are typically attractive and
+            water conserving. Some are native to <ph keyref="Cityname"/>, others from areas with
+            similar climate.</p>
+        <p>Plants adapted to the <ph keyref="Cityname"/>'s dry climate are naturally suited to less
+            water, and once established, many species perform best with infrequent, deep watering. </p>
+        <p>We have:<ul id="ul_ijz_b5s_33c">
+                <li>Water-efficient Trees</li>
+                <li>Water-efficient Shrubs</li>
+                <li>Water-efficient Perennials</li>
+            </ul><note
+                conref="../../Reuse/Notes/Water-efficientPlantList.dita#garden-note/garden-note"
+                id="note_u3y_dmk_43c"/></p>
+    </conbody>
+</concept>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?><map xmlns:css2fo="http://www.oxygenxml.com/css2fo" xmlns:dita-ot="http://dita-ot.sourceforge.net/ns/201007/dita-ot" xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/" xmlns:nd="http://www.oxygenxml.com/css2fo/named-destinations" xmlns:opentopic="http://www.idiominc.com/opentopic" xmlns:opentopic-index="http://www.idiominc.com/opentopic/index" xmlns:oxy="http://www.oxygenxml.com/extensions/author" xmlns:xs="http://www.w3.org/2001/XMLSchema" cascade="merge" class="- map/map " ditaarch:DITAArchVersion="1.3" domains="(map mapgroup-d) (topic abbrev-d) (topic delay-d) a(props deliveryTarget) (map ditavalref-d) (map glossref-d) (topic hazard-d) (topic hi-d) (topic indexing-d) (topic markup-d) (topic pr-d) (topic relmgmt-d) (topic sw-d) (topic ui-d) (topic ut-d) (topic markup-d xml-d)" specializations="@props/deliveryTarget" xtrc="map:1;3:6" xtrf="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/landscaping-design-manual.ditamap" xml:lang="en"><oxy:front-page class="- front-page/front-page "><oxy:front-page-title class="- front-page/front-page-title "><title xmlns:ot-placeholder="http://suite-sol.com/namespaces/ot-placeholder" class="- topic/title ">Landscaping Design Manual</title></oxy:front-page-title></oxy:front-page><opentopic:map xmlns:ot-placeholder="http://suite-sol.com/namespaces/ot-placeholder" class="- toc/toc "><oxy:toc-title class="- toc/title " empty="true"/>
+    <title class="- topic/title ">Landscaping Design Manual</title>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_1" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="how_to_use_this_manual"><resourceid appid="how_to_use_this_manual" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_1" class="- topic/navtitle ">How to use this manual</navtitle><?ditaot gentext?><?ditaot genshortdesc?><shortdesc class="- map/shortdesc ">Guidelines for using this manual effectively</shortdesc></topicmeta><?ditaot gentext?><?ditaot genshortdesc?></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_2" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="applicability_of_the_design_manual"><resourceid appid="applicability_of_the_design_manual" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_2" class="- topic/navtitle ">Applicability of the design manual</navtitle><?ditaot gentext?></topicmeta></topicref>
+    
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_3" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="about_landscaping"><resourceid appid="about_landscaping" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_3" class="- topic/navtitle ">About landscaping</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_4" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="landscape_design_considerations"><resourceid appid="landscape_design_considerations" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_4" class="- topic/navtitle ">Landscape design considerations</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_5" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="landscape_design_goals"><resourceid appid="landscape_design_goals" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_5" class="- topic/navtitle ">Landscape design goals</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_6" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="water_conservation_principles_in_landscape_design"><resourceid appid="water_conservation_principles_in_landscape_design" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_6" class="- topic/navtitle ">Water conservation principles in landscape design</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_7" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="water_efficient_plants"><resourceid appid="water_efficient_plants" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_7" class="- topic/navtitle ">Water-efficient plants</navtitle><?ditaot gentext?></topicmeta><topicref class="- map/topicref " href="#unique_8" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="water_effcient_trees"><resourceid appid="water_effcient_trees" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_8" class="- topic/navtitle ">Water-efficient trees</navtitle><?ditaot gentext?></topicmeta></topicref><topicref class="- map/topicref " href="#unique_9" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="water_efficient_shrubs"><resourceid appid="water_efficient_shrubs" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_9" class="- topic/navtitle ">Water-efficient shrubs</navtitle><?ditaot gentext?></topicmeta></topicref><topicref class="- map/topicref " href="#unique_10" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="water_efficient_perennials"><resourceid appid="water_efficient_perennials" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_10" class="- topic/navtitle ">Water-efficient perennials</navtitle><?ditaot gentext?></topicmeta></topicref></topicref>
+    <topicref audience="Homeowners" is-chapter="true" class="- map/topicref " href="#unique_11" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="converting_yard_to_landscape"><resourceid appid="converting_yard_to_landscape" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_11" class="- topic/navtitle ">Converting a yard to landscape</navtitle><?ditaot gentext?></topicmeta><topicref audience="Homeowners" class="- map/topicref " href="#unique_12" type="task"><topicmeta class="- map/topicmeta " data-topic-id="converting_yard_to_landscape_0"><resourceid appid="converting_yard_to_landscape_0" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_12" class="- topic/navtitle ">Steps to convert a yard to landscape</navtitle><?ditaot gentext?><?ditaot genshortdesc?><shortdesc class="- map/shortdesc ">A seven-step process for yard to landscape conversion</shortdesc></topicmeta></topicref></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_13" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="landscape_planning_worksheet"><resourceid appid="landscape_planning_worksheet" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_13" class="- topic/navtitle ">Landscape planning</navtitle><?ditaot gentext?></topicmeta><topicref class="- map/topicref " href="#unique_14" type="task"><topicmeta class="- map/topicmeta " data-topic-id="landscape_planning"><resourceid appid="landscape_planning" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_14" class="- topic/navtitle ">Steps to do plan a landscape </navtitle><?ditaot gentext?><?ditaot genshortdesc?><shortdesc class="- map/shortdesc ">A simple worksheet to do landscape planning.</shortdesc></topicmeta></topicref></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_15" type="concept"><topicmeta class="- map/topicmeta " data-topic-id="common_gardening_mistakes"><resourceid appid="common_gardening_mistakes" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_15" class="- topic/navtitle ">Common gardening mistakes</navtitle><?ditaot gentext?><?ditaot genshortdesc?><shortdesc class="- map/shortdesc ">Common gardening mistakes to avoid</shortdesc></topicmeta></topicref>
+    
+    
+    <?ditaot gentext?>
+    <?ditaot gentext?>
+</opentopic:map><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_1" topicrefclass="- map/topicref " nd:nd-id="how_to_use_this_manual" oid="how_to_use_this_manual" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">How to use this manual</ph></title>
+    <shortdesc class="- topic/shortdesc ">Guidelines for using this manual effectively</shortdesc>
+    <conbody class="- topic/body  concept/conbody " id="unique_1_Connect_42_disclaimer" nd:nd-id="disclaimer">
+        <ul class="- topic/ul " id="unique_1_Connect_42_ul_db1_x42_k3c" nd:nd-id="ul_db1_x42_k3c"><li class="- topic/li "><b class="+ topic/ph hi-d/b ">Start with Applicability (Chapter 2):</b> Confirm whether your project requires
+                compliance with the manual.</li><li class="- topic/li "><b class="+ topic/ph hi-d/b ">Understand the Basics (Chapters 3–5):</b> Review the principles of landscaping,
+                design considerations, and goals to align your project with community
+                standards.</li><li class="- topic/li "><b class="+ topic/ph hi-d/b ">Apply Water Conservation (Chapters 6–7):</b> Select water-efficient plants and
+                follow conservation practices to ensure sustainable design.</li><li class="- topic/li "><b class="+ topic/ph hi-d/b ">Explore Practical Guidance (Chapters 8–10):</b> Learn how to convert existing
+                yards, avoid common mistakes, and plan landscapes using worksheets and
+                diagrams.</li><li class="- topic/li "><b class="+ topic/ph hi-d/b ">Follow Procedures (Chapter 11):</b> Use the step-by-step guidance for preparing
+                design proposals, reviews, and approvals.</li><li class="- topic/li "><b class="+ topic/ph hi-d/b ">Finalize Your Project (Chapter 12):</b> Complete the process with the Certificate
+                of Completion, ensuring compliance with city requirements.</li></ul>
+        <p class="- topic/p " id="unique_1_Connect_42_d1" nd:nd-id="d1">Use this manual as both a <b class="+ topic/ph hi-d/b ">reference</b> and a <b class="+ topic/ph hi-d/b ">checklist</b>: consult
+            relevant chapters at each stage of your project, from concept to completion, to ensure
+            your landscape design is attractive, efficient, and environmentally responsible.</p>
+    </conbody>
+</concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_2" topicrefclass="- map/topicref " nd:nd-id="applicability_of_the_design_manual" oid="applicability_of_the_design_manual" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Applicability of the design manual</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">The design manual shall apply to all new and rehabilitated landscaping undertaken in
+            conjunction with any public agency or private development project, which project
+            otherwise requires a grading, building,or use permit, provided that homeowner provided
+            landscaping within single-family and multiple-family residential projects shall be
+            exempt.</p>
+        <p class="- topic/p " id="unique_2_Connect_42_P1" nd:nd-id="P1">It is recommended that the guidelines be followed for all public agency projects,
+            however, review of plans by the <ph class="- topic/ph " keyref="Cityname">Banglore</ph>'s Design Review Committee shall
+            not be mandatory.</p>
+        <p class="- topic/p ">Use this manual as both a <b class="+ topic/ph hi-d/b ">reference</b> and a <b class="+ topic/ph hi-d/b ">checklist</b>: consult
+            relevant chapters at each stage of your project, from concept to completion, to ensure
+            your landscape design is attractive, efficient, and environmentally responsible.</p>
+    </conbody>
+</concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_3" topicrefclass="- map/topicref " nd:nd-id="about_landscaping" oid="about_landscaping" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">About landscaping</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">The design and installation of landscaping and irrigation systems is to enhance the
+            visual quality of the environment. It involves suitable landscape design, planting,
+            maintenance, and therefore to recognize and encourage scientific principles and
+            techniques in landscaping.</p>
+        <image align="center" class="- topic/image " dita-ot:image-width="499" dita-ot:image-height="303" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/1.png" id="unique_3_Connect_42_image_hf3_53j_k3c" nd:nd-id="image_hf3_53j_k3c" placement="break" scale="60"/>
+    </conbody>
+</concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_4" topicrefclass="- map/topicref " nd:nd-id="landscape_design_considerations" oid="landscape_design_considerations" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Landscape design considerations</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">A number of local conditions and characteristics impact landscape design possibilities
+            and potential within the community, and therefore the structure of this document. First
+            and foremost, the community is located within the Valley, an arid, yet urbanized region.
+            This fact dictates that the encouragement of water efficient landscape design is a
+            prudent act, but moreover, that landscaping has the potential to provide visual and
+            environmental relief within an urban setting. </p>
+        <p class="- topic/p ">Second, the community lacks an abundance of natural landscape resources, also related to
+            the <ph class="- topic/ph " keyref="Cityname">Banglore</ph>'s high level of urbanization. The community is essentially
+            flat, lacking distinctive topographic form, and natural areas are virtually
+            non-existent. Consequently, development patterns are such that construction and
+            rehabilitation proceed in the midst of a pre-existing and consistent urban fabric. This
+            necessitates that landscape design respond to the built environment; landscapes must at
+            once enhance function, build order, generate and strengthen identity, and appeal to the
+            community's sense to taste. </p>
+        <p class="- topic/p ">Finally, it is recognized that it is a community which is essentially built out, with
+            over half of the <ph class="- topic/ph " keyref="Cityname">Banglore</ph>'s land area devoted to single family
+            residential use. Therefore, development results from infill construction and
+            rehabilitation, with some potential for redevelopment activity. <image align="center" class="- topic/image " dita-ot:image-width="1024" dita-ot:image-height="1024" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/2.png" id="unique_4_Connect_42_image_t1g_x3j_k3c" nd:nd-id="image_t1g_x3j_k3c" placement="break" scale="40"/></p>
+    </conbody>
+</concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_5" topicrefclass="- map/topicref " nd:nd-id="landscape_design_goals" oid="landscape_design_goals" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Landscape design goals</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">A landscape design manual and review procedures consider resource expenditure and ease of
+            use in achieving goals and objectives.</p>
+        <ul class="- topic/ul " id="unique_5_Connect_42_ul_phx_ysm_g3c" nd:nd-id="ul_phx_ysm_g3c"><li class="- topic/li ">Support environmental conservation and enhancement within the community; recognize
+                that a beautiful and efficient urban landscape design is integral to the community's
+                and region's quality of life.</li><li class="- topic/li ">Demonstrate and build community supports for a conservation ethic through
+                attractive, low maintenance and water efficient landscape design in the public
+                realm.</li><li class="- topic/li ">Encourage and require as necessary, aesthetically pleasing and functionally
+                appropriate landscaping for private sector development projects; water efficient
+                landscape design shall be addressed.</li><li class="- topic/li ">Promote understanding of plant materials; many water conserving species are quite
+                attractive and most conventional landscapes can prosper with much less water.</li><li class="- topic/li ">Provide standards and guidelines for suitable landscape design, to be used as
+                criteria in the evaluation of design proposals. As far as feasible, criteria and
+                review procedures shall consider ease of implementation.</li></ul>
+    </conbody>
+</concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_6" topicrefclass="- map/topicref " nd:nd-id="water_conservation_principles_in_landscape_design" oid="water_conservation_principles_in_landscape_design" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Water conservation principles in landscape design</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">Incorporate the main principles of water conservation in landscape design: </p>
+        <ul class="- topic/ul " id="unique_6_Connect_42_ul_m3y_stm_g3c" nd:nd-id="ul_m3y_stm_g3c"><li class="- topic/li ">Water conserving plants</li><li class="- topic/li ">Reduction of turf area </li><li class="- topic/li ">Grouping of plants according to watering needs</li><li class="- topic/li ">Irrigation to meet plant needs.<image align="center" class="- topic/image " dita-ot:image-width="766" dita-ot:image-height="1149" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/4.png" id="unique_6_Connect_42_image_dmn_1hs_33c" nd:nd-id="image_dmn_1hs_33c" placement="break" scale="45"/></li></ul>
+    </conbody>
+</concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_7" topicrefclass="- map/topicref " nd:nd-id="water_efficient_plants" oid="water_efficient_plants" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Water-efficient plants</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">This list contains the names of various plant materials that are typically attractive and
+            water conserving. Some are native to <ph class="- topic/ph " keyref="Cityname">Banglore</ph>, others from areas with
+            similar climate.</p>
+        <p class="- topic/p ">Plants adapted to the <ph class="- topic/ph " keyref="Cityname">Banglore</ph>'s dry climate are naturally suited to less
+            water, and once established, many species perform best with infrequent, deep watering. </p>
+        <p class="- topic/p ">We have:<ul class="- topic/ul " id="unique_7_Connect_42_ul_ijz_b5s_33c" nd:nd-id="ul_ijz_b5s_33c"><li class="- topic/li ">Water-efficient Trees</li><li class="- topic/li ">Water-efficient Shrubs</li><li class="- topic/li ">Water-efficient Perennials</li></ul><note class="- topic/note " id="unique_7_Connect_42_note_u3y_dmk_43c" nd:nd-id="note_u3y_dmk_43c">For further information, the Banglore Garden Book is an effective
+                reference. Those plant types marked with and asterisk (*) are especially water
+                efficient and adapted to the city climate.</note></p>
+    </conbody>
+<concept class="- topic/topic concept/concept " id="unique_8" topicrefclass="- map/topicref " nd:nd-id="water_effcient_trees" oid="water_effcient_trees" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Water-efficient trees</ph></title>
+    <conbody class="- topic/body  concept/conbody "><section class="- topic/section ">
+        <simpletable class="- topic/simpletable " frame="all" id="unique_8_Connect_42_simpletable_h14_wct_33c" nd:nd-id="simpletable_h14_wct_33c" relcolwidth="1* 1*">
+            <sthead class="- topic/sthead ">
+                <stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="1">Common Name</stentry>
+                <stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="1">Botanic Name</stentry>
+            </sthead>
+            <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="2">
+                    <p class="- topic/p ">Mexican Blue Palm</p>
+                </stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="2">
+                    <p class="- topic/p "><i class="+ topic/ph hi-d/i ">Brahea armata* </i></p>
+                </stentry></strow>
+            <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="3">
+                    <p class="- topic/p ">Guadalupe Palm</p>
+                </stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="3">
+                    <p class="- topic/p "><i class="+ topic/ph hi-d/i ">Brahea edulis </i></p>
+                </stentry></strow>
+            <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="4">
+                    <p class="- topic/p ">Pindo Palm</p>
+                </stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="4">
+                    <p class="- topic/p "><i class="+ topic/ph hi-d/i ">Butia capitata* </i></p>
+                </stentry></strow>
+            <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="5">
+                    <p class="- topic/p ">Bottle Brush</p>
+                </stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="5">
+                    <p class="- topic/p "><i class="+ topic/ph hi-d/i ">Callistemon citrinus* </i></p>
+                </stentry></strow>
+            <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="6">
+                    <p class="- topic/p ">Weeping Bottlebrush</p>
+                </stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="6">
+                    <p class="- topic/p "><i class="+ topic/ph hi-d/i ">Callistemon viminalis </i></p>
+                </stentry></strow>
+            <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="7">
+                    <p class="- topic/p ">Incense Cedar</p>
+                </stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="7">
+                    <p class="- topic/p "><i class="+ topic/ph hi-d/i ">Calocedrus decurrens </i></p>
+                </stentry></strow>
+            <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="8">
+                    <p class="- topic/p ">Crown of God Tree</p>
+                </stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="8">
+                    <p class="- topic/p "><i class="+ topic/ph hi-d/i ">Cassia xcelsa </i></p>
+                </stentry></strow>
+        </simpletable>
+    </section>
+        <section class="- topic/section ">
+            <note class="- topic/note " id="unique_8_Connect_42_note_kpd_lmk_43c" nd:nd-id="note_kpd_lmk_43c">For further information, the Banglore Garden Book is an effective
+                reference. Those plant types marked with and asterisk (*) are especially water
+                efficient and adapted to the city climate.</note>
+        </section></conbody>
+</concept><concept class="- topic/topic concept/concept " id="unique_9" topicrefclass="- map/topicref " nd:nd-id="water_efficient_shrubs" oid="water_efficient_shrubs" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Water-efficient shrubs</ph></title>
+    <conbody class="- topic/body  concept/conbody "><section class="- topic/section ">
+        <p class="- topic/p ">
+                <simpletable class="- topic/simpletable " frame="all" id="unique_9_Connect_42_simpletable_hrf_rft_33c" nd:nd-id="simpletable_hrf_rft_33c" relcolwidth="1* 1*">
+                    <sthead class="- topic/sthead ">
+                        <stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="1">Common Name</stentry>
+                        <stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="1">Botanical Name</stentry>
+                    </sthead>
+                    <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="2">Wattle</stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="2"><i class="+ topic/ph hi-d/i ">Acacia spp</i></stentry></strow>
+                    <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="3">Lily-of-the-Nile</stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="3"><i class="+ topic/ph hi-d/i ">Agapanthus africanus </i></stentry></strow>
+                    <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="4">Agave</stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="4"><i class="+ topic/ph hi-d/i ">Aloe spp* </i></stentry></strow>
+                    <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="5">Tree Aloe</stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="5"><i class="+ topic/ph hi-d/i ">Aloe arborescens</i></stentry></strow>
+                    <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="6">Strawberry Tree</stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="6"><i class="+ topic/ph hi-d/i ">Arbutes unedo* </i></stentry></strow>
+                    <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="7">Manzanita</stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="7"><i class="+ topic/ph hi-d/i ">Arctostaphylos spp* </i></stentry></strow>
+                    <strow class="- topic/strow "><stentry class="- topic/stentry " dita-ot:x="1" dita-ot:y="8">Sage/Wormwood</stentry><stentry class="- topic/stentry " dita-ot:x="2" dita-ot:y="8"><i class="+ topic/ph hi-d/i ">Artemesia spp* </i></stentry></strow>
+                </simpletable>
+        </p>
+            <note class="- topic/note " id="unique_9_Connect_42_note_qm2_nmk_43c" nd:nd-id="note_qm2_nmk_43c">For further information, the Banglore Garden Book is an effective
+                reference. Those plant types marked with and asterisk (*) are especially water
+                efficient and adapted to the city climate.</note>
+    </section></conbody>
+</concept><concept class="- topic/topic concept/concept " id="unique_10" topicrefclass="- map/topicref " nd:nd-id="water_efficient_perennials" oid="water_efficient_perennials" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Water-efficient perennials</ph></title>
+    <conbody class="- topic/body  concept/conbody "><section class="- topic/section ">
+        <p class="- topic/p ">
+            <table class="- topic/table " colsep="1" frame="all" id="unique_10_Connect_42_table_ky5_t3t_33c" nd:nd-id="table_ky5_t3t_33c" rowsep="1">
+                <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Water-efficient Perennials, Bulbs, and Annuals</ph></title>
+                <tgroup class="- topic/tgroup " cols="2">
+                    <colspec class="- topic/colspec " colname="col1" colnum="1" colwidth="1*" xtrc="colspec:1;10:69" xtrf="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Topics/References/water_efficient_perennials.dita" style="width:50%;"/>
+                    <colspec class="- topic/colspec " colname="col2" colnum="2" colwidth="1*" xtrc="colspec:2;11:69" xtrf="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Topics/References/water_efficient_perennials.dita" style="width:50%;"/>
+                    <thead class="- topic/thead ">
+                        <row class="- topic/row "><entry align="left" class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="1">Common Name</entry><entry align="left" class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="1">Botanical Name</entry></row>
+                    </thead>
+                    <tbody class="- topic/tbody ">
+                        <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="2">Yarrow</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="2"><i class="+ topic/ph hi-d/i ">Achillea spp* </i></entry></row>
+                        <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="3">Lily of the Nile</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="3"><i class="+ topic/ph hi-d/i ">Agave spp* </i></entry></row>
+                        <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="4">Aloe</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="4"><i class="+ topic/ph hi-d/i ">Aloe spp* </i></entry></row>
+                        <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="5">Alyssum</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="5"><i class="+ topic/ph hi-d/i ">Amaryllis belladonna* </i></entry></row>
+                        <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="6">Anacyclus</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="6"><i class="+ topic/ph hi-d/i ">Anacyclus depressus </i></entry></row>
+                        <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="7">Columbrine</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="7"><i class="+ topic/ph hi-d/i ">Aquilegia spp</i></entry></row>
+                    </tbody>
+                </tgroup>
+            </table>
+        </p>
+            <note class="- topic/note " id="unique_10_Connect_42_note_xhb_smk_43c" nd:nd-id="note_xhb_smk_43c">For further information, the Banglore Garden Book is an effective
+                reference. Those plant types marked with and asterisk (*) are especially water
+                efficient and adapted to the city climate.</note>
+    </section></conbody>
+</concept></concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_11" topicrefclass="- map/topicref " audience="Homeowners" nd:nd-id="converting_yard_to_landscape" oid="converting_yard_to_landscape" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Converting a yard to landscape</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">If you get the chance to design a landscape from scratch, you can do it straight-forward.
+            But sometimes it is not practical for a homeowner with an established landscape to make
+            the changeover to a friendly design immediately.</p>
+    </conbody>
+<task class="- topic/topic task/task " id="unique_12" topicrefclass="- map/topicref " audience="Homeowners" nd:nd-id="converting_yard_to_landscape_0" oid="converting_yard_to_landscape_0" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Steps to convert a yard to landscape</ph></title>
+    <shortdesc class="- topic/shortdesc ">A seven-step process for yard to landscape conversion</shortdesc>
+    <taskbody class="- topic/body task/taskbody "><context class="- topic/section task/context "><p class="- topic/p "> Converting an established yard to a friendly landscape can be done most effectively in
+            about three years and seven steps.</p></context><steps class="- topic/ol task/steps "><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Develop a master plan. </cmd></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Install Hardscapes - Patios, Walkways, Decks, Pools, etc. </cmd></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Create new tree beds </cmd></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Install trees </cmd></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Prepare plant beds </cmd></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Install plant beds </cmd></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Repeat steps 5 &amp; 6 </cmd></step></steps></taskbody>
+</task></concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_13" topicrefclass="- map/topicref " nd:nd-id="landscape_planning_worksheet" oid="landscape_planning_worksheet" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Landscape planning</ph></title>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">A simple worksheet can be used for both new and established landscapes. By following
+            this, you will be on your way to a thriving, low-maintenance landscape suited to your
+            climate and needs. Once you have a plan, you can easily choose plants suited for the
+            conditions in your landscape.</p>
+    </conbody>
+<task class="- topic/topic task/task " id="unique_14" topicrefclass="- map/topicref " nd:nd-id="landscape_planning" oid="landscape_planning" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Steps to do plan a landscape </ph></title>
+    <shortdesc class="- topic/shortdesc ">A simple worksheet to do landscape planning.</shortdesc>
+    <taskbody class="- topic/body task/taskbody "><context class="- topic/section task/context "><p class="- topic/p "> It is a widely accepted worksheet for landscape designers and planners</p></context><steps class="- topic/ol task/steps "><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Decide why you want a landscape. </cmd><info class="- topic/itemgroup task/info ">
+                                        <image align="center" class="- topic/image " dita-ot:image-width="1024" dita-ot:image-height="1024" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/lp1.png" id="unique_14_Connect_42_image_wdf_l3j_k3c" nd:nd-id="image_wdf_l3j_k3c" placement="break" scale="40"/>
+                                </info></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Obtain a soil analysis. </cmd><info class="- topic/itemgroup task/info ">
+                                        <image align="center" class="- topic/image " dita-ot:image-width="1024" dita-ot:image-height="1024" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/lp2.png" id="unique_14_Connect_42_image_gdg_r2j_k3c" nd:nd-id="image_gdg_r2j_k3c" placement="break" scale="40"/>
+                                </info></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Draw a site plan. </cmd><info class="- topic/itemgroup task/info ">
+                                        <image align="center" class="- topic/image " dita-ot:image-width="1024" dita-ot:image-height="1024" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/lp3.png" id="unique_14_Connect_42_image_msw_52j_k3c" nd:nd-id="image_msw_52j_k3c" placement="break" scale="40"/>
+                                </info></step><step class="- topic/li task/step ">
+                                <cmd class="- topic/ph task/cmd "> Inventory your landscape.  </cmd>
+                                <info class="- topic/itemgroup task/info ">
+                                        <image align="center" class="- topic/image " dita-ot:image-width="1024" dita-ot:image-height="1024" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/lp4.png" id="unique_14_Connect_42_image_sqq_z2j_k3c" nd:nd-id="image_sqq_z2j_k3c" placement="break" scale="40"/>
+                                </info>
+                        </step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Draw an activity diagram. </cmd><info class="- topic/itemgroup task/info ">
+                                        <image align="center" class="- topic/image " dita-ot:image-width="1024" dita-ot:image-height="1536" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/lp5.png" id="unique_14_Connect_42_image_ozj_cfj_k3c" nd:nd-id="image_ozj_cfj_k3c" placement="break" scale="30"/>
+                                </info></step><step class="- topic/li task/step "><cmd class="- topic/ph task/cmd "> Create a landscape plan. </cmd><info class="- topic/itemgroup task/info ">
+                                        <image align="center" class="- topic/image " dita-ot:image-width="1024" dita-ot:image-height="1024" href="file:/D:/OXygen%20xml%20Dita/landscaping%20guide/Images/lp6.png" id="unique_14_Connect_42_image_eyp_2fj_k3c" nd:nd-id="image_eyp_2fj_k3c" placement="break" scale="40"/>
+                                </info></step></steps></taskbody>
+</task></concept><concept break-before="true" is-chapter="true" class="- topic/topic concept/concept " id="unique_15" topicrefclass="- map/topicref " nd:nd-id="common_gardening_mistakes" oid="common_gardening_mistakes" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">Common gardening mistakes</ph></title>
+    <shortdesc class="- topic/shortdesc ">Common gardening mistakes to avoid</shortdesc>
+    <conbody class="- topic/body  concept/conbody ">
+        <p class="- topic/p ">Some gardening may create a lot of issues leading to pest and disease problems, wastes
+            water, and can wash pollutants into water bodies. Some may even lead to cramped and weak
+            trees, insect development and even to the pollution of the garden.</p>
+        <p class="- topic/p ">These mistakes are to be avoided:<ul class="- topic/ul " id="unique_15_Connect_42_ol_h4s_dxy_33c" nd:nd-id="ol_h4s_dxy_33c"><li class="- topic/li ">Over watering - watering to the point of run off or leaching.</li><li class="- topic/li ">Over planting - designing a landscape with more plants that can adequately be
+                    sustained.</li><li class="- topic/li ">Over pruning - removing more foliage or branches from a plant than is healthy
+                    for it</li><li class="- topic/li ">Fertilizing inappropriately - applying more fertilizers than necessary</li><li class="- topic/li ">Using pesticides incorrectly - applying more or wrong pesticides</li></ul></p>
+    </conbody>
+</concept></map>
